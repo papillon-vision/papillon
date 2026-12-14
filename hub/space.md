@@ -5,6 +5,8 @@ emoji: 🦋
 colorFrom: green
 colorTo: gray
 sdk: static
+models:
+- NikitaPFE/papillon
 app_file: index.html
 short_description: Try a focus point predictor for people, cats and dogs.
 ---
@@ -15,7 +17,7 @@ Papillon 144 selects a focus point for people, dogs and cats. Choose a sample, o
 
 The demo runs the C model through WebAssembly in your browser. The app does not upload photos or video frames. Camera access depends on browser permissions. The browser's image decoding and resize filter may shift the point relative to the Python example.
 
-See [photo credits](../web/credits.html) for attribution and licenses.
+[Model weights](https://huggingface.co/NikitaPFE/papillon) · [Source code](https://github.com/papillon-vision/papillon) · [Photo credits](../web/credits.html)
 
 ## License
 

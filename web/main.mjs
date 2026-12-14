@@ -92,6 +92,8 @@ async function displayPhoto(index, file) {
     return;
   }
   const image = new Image();
+  // Keep the canvas readable when an example redirects to a CDN.
+  if (!file) image.crossOrigin = 'anonymous';
   const name = file ? file.name : examples[index][1];
   const url = file ? URL.createObjectURL(file) : 'examples/' + examples[index][0];
   image.src = url;
@@ -165,6 +167,7 @@ function connectControls() {
   examples.forEach(([file, name], index) => {
     const item = document.createElement('button');
     const image = new Image();
+    image.crossOrigin = 'anonymous';
     image.alt = name;
     image.src = 'examples/' + file;
     item.title = name;

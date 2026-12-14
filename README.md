@@ -4,7 +4,7 @@
 
 Papillon is a family of compact neural networks for autofocus target selection in cameras and embedded systems. Given a preview frame, the network suggests a single focus point. The camera uses that point to measure focus and drive the lens.
 
-[Run locally](#run-locally) · [C interface](docs/inference.md#native-c) · [Browser API](browser/README.md) · [Reproduce the results](results/SCENARIOS.md#reproduce)
+[Try the demo](https://huggingface.co/spaces/NikitaPFE/papillon) · [Model weights](https://huggingface.co/NikitaPFE/papillon) · [Run locally](#run-locally) · [C interface](docs/inference.md#native-c) · [Browser API](browser/README.md) · [Reproduce the results](results/SCENARIOS.md#reproduce)
 
 ## Papillon 144
 

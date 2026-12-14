@@ -89,7 +89,15 @@ def space(dest):
     dest.mkdir(parents=True, exist_ok=True)
     card = (ROOT / "hub/space.md").read_text()
     (dest / "README.md").write_text(card.replace("](../web/", "](").replace("](../LICENSE)", "](LICENSE)"))
-    for name in ("index.html", "style.css", "mark.svg", "credits.html"):
+    # Static Spaces redirect WASM and example images to the Hugging Face CDN.
+    html = (ROOT / "web/index.html").read_text()
+    for directive in ("connect-src", "img-src"):
+        local = f"{directive} 'self'"
+        if html.count(local) != 1:
+            raise ValueError(f"Unexpected {directive} policy")
+        html = html.replace(local, local + " https://*.cdn.hf.co")
+    (dest / "index.html").write_text(html)
+    for name in ("style.css", "mark.svg", "credits.html"):
         copy(dest, "web/" + name, name)
     for name in EXAMPLES:
         copy(dest, "web/examples/" + name, "examples/" + name)

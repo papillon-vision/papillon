@@ -16,6 +16,8 @@ tags:
 
 Papillon is a family of compact models for photography. Papillon 144 predicts one focus point for **people, dogs and cats**. It returns a point even when the scene is empty. Use it to suggest where a camera or photo editor should focus. The camera still controls the lens.
 
+[Try the demo](https://huggingface.co/spaces/NikitaPFE/papillon) · [Source code](https://github.com/papillon-vision/papillon) · [Training recipe](https://github.com/papillon-vision/papillon/blob/main/TRAINING.md)
+
 ![Feature maps, peak selection and focus point](../docs/architecture.png)
 
 [Dog in Chacachacare](https://commons.wikimedia.org/wiki/File:Dog_in_Chacachacare.jpg) by Wilfredor, CC0. The figure shows an FP32 pass.
