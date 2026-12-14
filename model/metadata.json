@@ -1,0 +1,54 @@
+{
+  "name": "refine_heads",
+  "config": {
+    "name": "refine_heads",
+    "arch": "overlap",
+    "init": "study/size50/best.pt",
+    "threads": 5,
+    "pool": "clean/curated",
+    "sets": [
+      "train",
+      "pets-train",
+      "extra"
+    ],
+    "epochs": 4,
+    "lr": 0.00055,
+    "seed": 143,
+    "data_seed": 143,
+    "head_weight": 2.0
+  },
+  "parameters": 53217,
+  "bytes": 55344,
+  "workspace": 62848,
+  "epoch": 2,
+  "select": {
+    "n": 800,
+    "fp32": 644,
+    "c": 644
+  },
+  "pets-val": {
+    "n": 369,
+    "fp32": 347,
+    "c": 346
+  },
+  "fp32": 0.8388448509485095,
+  "c": 0.8381673441734417,
+  "n": 14590,
+  "manifest": "dcf2abf0bfff968c37cd1f552996a15e08d46c8fa5975d156b6d57e96d8c8f73",
+  "steps": 912,
+  "seconds": 128.28,
+  "sha256": {
+    "papillon.pt": "20e7e8008c886795380d787d1219a93ca732dea6ca85f730dadc33c254d3a014",
+    "papillon.pfl": "4642e7b846719ae93033c639e4dc3d83727bfa684fffed19cc8e5a58bc2e3b97"
+  },
+  "decoder": "pfl_point_prior",
+  "input": [
+    96,
+    144,
+    3
+  ],
+  "output": [
+    12,
+    18
+  ]
+}

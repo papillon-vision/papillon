@@ -1,0 +1,48 @@
+{
+  "source": "https://s3.amazonaws.com/images.cocodataset.org/val2017/",
+  "annotation_member": "annotations/person_keypoints_val2017.json",
+  "annotation_sha256": "788e2dae83c86bd547be7fab269d6399df5671063d29a61360cdb2cc370d2b14",
+  "val2017_images": 5000,
+  "eyes_candidates": 1487,
+  "decoded": 1487,
+  "decode_rejects": {},
+  "compared_frames": {
+    "larger": 99985,
+    "blind": 3600,
+    "extra": 1063,
+    "field": 1800,
+    "guard-oi": 1397,
+    "heads": 54,
+    "pets-test": 369,
+    "pets-train": 2933,
+    "pets-val": 369,
+    "select": 800,
+    "train": 4867,
+    "unseen": 1800
+  },
+  "thresholds": {
+    "coarse": 0.85,
+    "fine": 0.72,
+    "edge": 0.55
+  },
+  "near_pairs": {
+    "larger": 13,
+    "train": 2,
+    "unseen": 1,
+    "internal": 1
+  },
+  "exact_matches": {},
+  "excluded_by_reason": {
+    "external_near": 8,
+    "internal_near": 2
+  },
+  "duplicate_rejects": 10,
+  "accepted": 1477,
+  "accepted_boxes": 2860,
+  "frame_shape": [
+    96,
+    144,
+    3
+  ],
+  "frame_dtype": "uint8"
+}

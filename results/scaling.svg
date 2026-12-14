@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" role="img" aria-labelledby="title desc">
+<title id="title">Papillon · C hit rate by training set size</title>
+<desc id="desc">25,000 training images yield 82.90%, 50,000 training images yield 83.96%, 99,804 training images yield 83.92%. Fine-tuned scaled reference 81.71%.</desc>
+<rect width="880" height="400" fill="#fafaf8"/>
+<g fill="#17262b" font-family="Helvetica, Arial, sans-serif" font-size="16">
+<text x="32" y="37" font-size="23" font-weight="bold">C hit rate on 7,200 photos</text>
+<path d="M34 66h36" stroke="#006c65" stroke-width="3"/>
+<text x="82" y="71">Overlap from scratch</text>
+<path d="M302 66h40" stroke="#94512c" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="354" y="71">Fine-tuned scaled reference · 81.71%</text>
+<path d="M90 100.0H840" stroke="#ccd6d5"/>
+<text x="75" y="105.0" text-anchor="end">85%</text>
+<path d="M90 147.5H840" stroke="#ccd6d5"/>
+<text x="75" y="152.5" text-anchor="end">84%</text>
+<path d="M90 195.0H840" stroke="#ccd6d5"/>
+<text x="75" y="200.0" text-anchor="end">83%</text>
+<path d="M90 242.5H840" stroke="#ccd6d5"/>
+<text x="75" y="247.5" text-anchor="end">82%</text>
+<path d="M90 290.0H840" stroke="#ccd6d5"/>
+<text x="75" y="295.0" text-anchor="end">81%</text>
+<path d="M90 256.35H840" stroke="#94512c" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="130,199.62 343,149.48 770,151.46" fill="none" stroke="#006c65" stroke-width="3"/>
+<g text-anchor="middle">
+<circle cx="130" cy="199.62" r="6" fill="#006c65" stroke="white" stroke-width="2"/>
+<text x="130" y="322" font-size="19" font-weight="bold" fill="#006c65">82.90%</text>
+<text x="130" y="346">25,000</text>
+<circle cx="343" cy="149.48" r="6" fill="#006c65" stroke="white" stroke-width="2"/>
+<text x="343" y="322" font-size="19" font-weight="bold" fill="#006c65">83.96%</text>
+<text x="343" y="346">50,000</text>
+<circle cx="770" cy="151.46" r="6" fill="#006c65" stroke="white" stroke-width="2"/>
+<text x="770" y="322" font-size="19" font-weight="bold" fill="#006c65">83.92%</text>
+<text x="770" y="346">99,804</text>
+<text x="450" y="382">Training images per run</text>
+</g></g></svg>

@@ -1,0 +1,445 @@
+{
+  "selected": "refine_heads",
+  "runs": [
+    {
+      "name": "size25",
+      "config": {
+        "name": "size25",
+        "arch": "overlap",
+        "init": null,
+        "threads": 5,
+        "pool": "clean/25k",
+        "sets": [
+          "train",
+          "pets-train",
+          "extra"
+        ],
+        "epochs": 10,
+        "lr": 0.003,
+        "seed": 143,
+        "data_seed": 143,
+        "head_weight": 1.0
+      },
+      "weights": {
+        "best.pt": "b8613309026dad0d3db980dc94f8be970f53ed009e4665bab3c2839e6f2e5cba",
+        "best.pfl": "08e20ab05a4c248f6730919cfbe9aa05517e052f9e2f621e1079dce9b1166960"
+      },
+      "parameters": 53217,
+      "bytes": 55344,
+      "workspace": 62848,
+      "epoch": 10,
+      "select": {
+        "n": 800,
+        "fp32": 625,
+        "c": 624
+      },
+      "pets-val": {
+        "n": 369,
+        "fp32": 327,
+        "c": 325
+      },
+      "fp32": 0.8074822154471545,
+      "c": 0.8051897018970189,
+      "n": 25000,
+      "manifest": "1efaf83b4eee86aeac94449e1619838ea03f90d600ae98dc0565f3e938236554",
+      "steps": 3910,
+      "seconds": 583.46
+    },
+    {
+      "name": "size50",
+      "config": {
+        "name": "size50",
+        "arch": "overlap",
+        "init": null,
+        "threads": 5,
+        "pool": "clean/50k",
+        "sets": [
+          "train",
+          "pets-train",
+          "extra"
+        ],
+        "epochs": 10,
+        "lr": 0.003,
+        "seed": 143,
+        "data_seed": 143,
+        "head_weight": 1.0
+      },
+      "weights": {
+        "best.pt": "b2fb47d27820c33a99a403f90e8c337dc88712d21d3ff1d4e647886498147204",
+        "best.pfl": "b81f91910a1d2ca5dd4ca1bd37f9a9a934dc864a7dfc7830971f5c4a914d3349"
+      },
+      "parameters": 53217,
+      "bytes": 55344,
+      "workspace": 62848,
+      "epoch": 10,
+      "select": {
+        "n": 800,
+        "fp32": 639,
+        "c": 636
+      },
+      "pets-val": {
+        "n": 369,
+        "fp32": 326,
+        "c": 326
+      },
+      "fp32": 0.8199297086720868,
+      "c": 0.8171172086720867,
+      "n": 50000,
+      "manifest": "8a195fc941857a734751bb36e0af6c394ebd001d68e563b654b5e14ebd06ac28",
+      "steps": 7820,
+      "seconds": 1096.31
+    },
+    {
+      "name": "sizefull",
+      "config": {
+        "name": "sizefull",
+        "arch": "overlap",
+        "init": null,
+        "threads": 5,
+        "pool": "clean",
+        "sets": [
+          "train",
+          "pets-train",
+          "extra"
+        ],
+        "epochs": 10,
+        "lr": 0.003,
+        "seed": 143,
+        "data_seed": 143,
+        "head_weight": 1.0
+      },
+      "weights": {
+        "best.pt": "50220491a66f344619b334a2c4554cda45c877211aeef0c6819f466418dba89f",
+        "best.pfl": "35824c0d1ad387d7b1c2d2327e7de547f464074b0231526c09bd78b6733728d0"
+      },
+      "parameters": 53217,
+      "bytes": 55344,
+      "workspace": 62848,
+      "epoch": 6,
+      "select": {
+        "n": 800,
+        "fp32": 624,
+        "c": 624
+      },
+      "pets-val": {
+        "n": 369,
+        "fp32": 328,
+        "c": 331
+      },
+      "fp32": 0.8072222222222222,
+      "c": 0.8092547425474255,
+      "n": 99804,
+      "manifest": "af92840f706616d66a737ff892d3d08fcffaff6a54aa35fc8298e5599dd88c59",
+      "steps": 15600,
+      "seconds": 2197.85
+    },
+    {
+      "name": "full_base",
+      "config": {
+        "name": "full_base",
+        "arch": "base",
+        "init": null,
+        "threads": 5,
+        "pool": "clean",
+        "sets": [
+          "train",
+          "pets-train",
+          "extra"
+        ],
+        "epochs": 10,
+        "lr": 0.003,
+        "seed": 143,
+        "data_seed": 143,
+        "head_weight": 1.0
+      },
+      "weights": {
+        "best.pt": "b3950e6972671a617eb678a3ee1e42e51fcb7d426a8c6e0a73bb94b516506a67",
+        "best.pfl": "80d3f2442e4980398c74b064a62d8e5ceda54f0afce8ba103a002d9d1438a989"
+      },
+      "parameters": 50561,
+      "bytes": 52532,
+      "workspace": 62848,
+      "epoch": 9,
+      "select": {
+        "n": 800,
+        "fp32": 623,
+        "c": 622
+      },
+      "pets-val": {
+        "n": 369,
+        "fp32": 322,
+        "c": 323
+      },
+      "fp32": 0.8022196815718158,
+      "c": 0.8019596883468835,
+      "n": 99804,
+      "manifest": "af92840f706616d66a737ff892d3d08fcffaff6a54aa35fc8298e5599dd88c59",
+      "steps": 15600,
+      "seconds": 1817.07
+    },
+    {
+      "name": "full_aligned",
+      "config": {
+        "name": "full_aligned",
+        "arch": "aligned",
+        "init": null,
+        "threads": 5,
+        "pool": "clean",
+        "sets": [
+          "train",
+          "pets-train",
+          "extra"
+        ],
+        "epochs": 10,
+        "lr": 0.003,
+        "seed": 143,
+        "data_seed": 143,
+        "head_weight": 1.0
+      },
+      "weights": {
+        "best.pt": "63f08166466210a5bc34d98788209299b4b9388aea5adfb0867baf6a038fff36",
+        "best.pfl": "5bac4bc6b38ab897791bcd32be7e3d7d3bb0e3dc241f298cf757824e51decc3d"
+      },
+      "parameters": 55529,
+      "bytes": 57632,
+      "workspace": 62848,
+      "epoch": 7,
+      "select": {
+        "n": 800,
+        "fp32": 638,
+        "c": 639
+      },
+      "pets-val": {
+        "n": 369,
+        "fp32": 324,
+        "c": 322
+      },
+      "fp32": 0.8176371951219512,
+      "c": 0.8172196815718158,
+      "n": 99804,
+      "manifest": "af92840f706616d66a737ff892d3d08fcffaff6a54aa35fc8298e5599dd88c59",
+      "steps": 15600,
+      "seconds": 2193.13
+    },
+    {
+      "name": "full_pyramid",
+      "config": {
+        "name": "full_pyramid",
+        "arch": "pyramid",
+        "init": null,
+        "threads": 5,
+        "pool": "clean",
+        "sets": [
+          "train",
+          "pets-train",
+          "extra"
+        ],
+        "epochs": 10,
+        "lr": 0.003,
+        "seed": 143,
+        "data_seed": 143,
+        "head_weight": 1.0
+      },
+      "weights": {
+        "best.pt": "da425d116134fef6d064e6dde7d8461c8f189554dcbf0aadb8215cf89982ffb6",
+        "best.pfl": "4bdb7e4cf09e902d11c32eaacd9cc4fa8bf5009e242bf78d3430adac7a2d7d04"
+      },
+      "parameters": 54069,
+      "bytes": 56112,
+      "workspace": 62848,
+      "epoch": 10,
+      "select": {
+        "n": 800,
+        "fp32": 638,
+        "c": 636
+      },
+      "pets-val": {
+        "n": 369,
+        "fp32": 326,
+        "c": 320
+      },
+      "fp32": 0.8189922086720868,
+      "c": 0.8130521680216802,
+      "n": 99804,
+      "manifest": "af92840f706616d66a737ff892d3d08fcffaff6a54aa35fc8298e5599dd88c59",
+      "steps": 15600,
+      "seconds": 2690.3900000000003
+    },
+    {
+      "name": "full_context",
+      "config": {
+        "name": "full_context",
+        "arch": "context",
+        "init": null,
+        "threads": 5,
+        "pool": "clean",
+        "sets": [
+          "train",
+          "pets-train",
+          "extra"
+        ],
+        "epochs": 10,
+        "lr": 0.003,
+        "seed": 143,
+        "data_seed": 143,
+        "head_weight": 1.0
+      },
+      "weights": {
+        "best.pt": "f798f196acbba3d6a39db0fed3ec9f02b4aa267aedb8ee019f5e35dc3585f2b5",
+        "best.pfl": "0599ed9b775d128c8f4ba8789ffb631efceafdfeba5fe53ab96eb472a9b29890"
+      },
+      "parameters": 69601,
+      "bytes": 71728,
+      "workspace": 62848,
+      "epoch": 9,
+      "select": {
+        "n": 800,
+        "fp32": 643,
+        "c": 640
+      },
+      "pets-val": {
+        "n": 369,
+        "fp32": 318,
+        "c": 316
+      },
+      "fp32": 0.8182596544715447,
+      "c": 0.8140921409214092,
+      "n": 99804,
+      "manifest": "af92840f706616d66a737ff892d3d08fcffaff6a54aa35fc8298e5599dd88c59",
+      "steps": 15600,
+      "seconds": 2392.74
+    },
+    {
+      "name": "head2",
+      "config": {
+        "name": "head2",
+        "arch": "pyramid",
+        "init": null,
+        "threads": 5,
+        "pool": "clean",
+        "sets": [
+          "train",
+          "pets-train",
+          "extra"
+        ],
+        "epochs": 10,
+        "lr": 0.003,
+        "seed": 143,
+        "data_seed": 143,
+        "head_weight": 2.0
+      },
+      "weights": {
+        "best.pt": "fd9c055fd2af078d368f053cb65b3d14c468710c90ca6d429d49d479e3271dd9",
+        "best.pfl": "ba0417934434a141e583b9872edc8a40b4e93558d22e2df7ebb14a37d6e10105"
+      },
+      "parameters": 54069,
+      "bytes": 56112,
+      "workspace": 62848,
+      "epoch": 8,
+      "select": {
+        "n": 800,
+        "fp32": 634,
+        "c": 637
+      },
+      "pets-val": {
+        "n": 369,
+        "fp32": 332,
+        "c": 334
+      },
+      "fp32": 0.8193072493224932,
+      "c": 0.8234747628726287,
+      "n": 99804,
+      "manifest": "af92840f706616d66a737ff892d3d08fcffaff6a54aa35fc8298e5599dd88c59",
+      "steps": 15600,
+      "seconds": 2653.2799999999997
+    },
+    {
+      "name": "refine_plain",
+      "config": {
+        "name": "refine_plain",
+        "arch": "overlap",
+        "init": "study/size50/best.pt",
+        "threads": 5,
+        "pool": "clean/curated",
+        "sets": [
+          "train",
+          "pets-train",
+          "extra"
+        ],
+        "epochs": 4,
+        "lr": 0.00055,
+        "seed": 143,
+        "data_seed": 143,
+        "head_weight": 1.0
+      },
+      "weights": {
+        "best.pt": "9763c093d1f9f57dd27f9355c260be19f0c135f86b69ccc6f89287ba5bc6e340",
+        "best.pfl": "92e1508cfae0738b9d661cd602d8bc6e63d62514af94c2624444720840d68378"
+      },
+      "parameters": 53217,
+      "bytes": 55344,
+      "workspace": 62848,
+      "epoch": 2,
+      "select": {
+        "n": 800,
+        "fp32": 644,
+        "c": 645
+      },
+      "pets-val": {
+        "n": 369,
+        "fp32": 344,
+        "c": 341
+      },
+      "fp32": 0.8368123306233062,
+      "c": 0.835717310298103,
+      "n": 14590,
+      "manifest": "dcf2abf0bfff968c37cd1f552996a15e08d46c8fa5975d156b6d57e96d8c8f73",
+      "steps": 912,
+      "seconds": 129.98
+    },
+    {
+      "name": "refine_heads",
+      "config": {
+        "name": "refine_heads",
+        "arch": "overlap",
+        "init": "study/size50/best.pt",
+        "threads": 5,
+        "pool": "clean/curated",
+        "sets": [
+          "train",
+          "pets-train",
+          "extra"
+        ],
+        "epochs": 4,
+        "lr": 0.00055,
+        "seed": 143,
+        "data_seed": 143,
+        "head_weight": 2.0
+      },
+      "weights": {
+        "best.pt": "20e7e8008c886795380d787d1219a93ca732dea6ca85f730dadc33c254d3a014",
+        "best.pfl": "4642e7b846719ae93033c639e4dc3d83727bfa684fffed19cc8e5a58bc2e3b97"
+      },
+      "parameters": 53217,
+      "bytes": 55344,
+      "workspace": 62848,
+      "epoch": 2,
+      "select": {
+        "n": 800,
+        "fp32": 644,
+        "c": 644
+      },
+      "pets-val": {
+        "n": 369,
+        "fp32": 347,
+        "c": 346
+      },
+      "fp32": 0.8388448509485095,
+      "c": 0.8381673441734417,
+      "n": 14590,
+      "manifest": "dcf2abf0bfff968c37cd1f552996a15e08d46c8fa5975d156b6d57e96d8c8f73",
+      "steps": 912,
+      "seconds": 128.28
+    }
+  ]
+}

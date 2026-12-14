@@ -1,0 +1,1466 @@
+{
+  "manifest_sha256": "e58ca6bb19e7edcbad2941a71f909804dc7e8033834d236ef504d8f20e33c4e2",
+  "training": 99985,
+  "retained": 99804,
+  "notes": [
+    "Reviewed 53 cross-split and 388 within-pool pairs. One-based sheet numbers. Exclude duplicate images, color edits and closely matching shots from the same scene. Shared borders, horizons or similar animals alone do not qualify. All prior confirmed scale pairs were matched by source and ID.",
+    "Reviewed 68 images with boxes across 17 strata, four images each. No systematic displacement observed. COCO includes very small or peripheral face targets (8537, 8786). Oxford and pethead target heads. Some Open Images boxes cover entire pets. Mixed scenes often target people.",
+    "The similarity screen can miss crops, shifts or altered copies. It does not guarantee subject-level separation."
+  ],
+  "confirmed_cross": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    20,
+    21,
+    26,
+    33,
+    36,
+    42,
+    53
+  ],
+  "confirmed_internal": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    69,
+    71,
+    72,
+    73,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    82,
+    84,
+    87,
+    89,
+    92,
+    95,
+    97,
+    99,
+    100,
+    104,
+    105,
+    109,
+    111,
+    112,
+    114,
+    115,
+    116,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    128,
+    129,
+    135,
+    136,
+    140,
+    141,
+    142,
+    143,
+    145,
+    146,
+    150,
+    152,
+    153,
+    155,
+    156,
+    158,
+    159,
+    160,
+    167,
+    169,
+    170,
+    175,
+    177,
+    182,
+    183,
+    184,
+    192,
+    194,
+    195,
+    196,
+    197,
+    198,
+    202,
+    206,
+    209,
+    220,
+    226,
+    229,
+    232,
+    238,
+    239,
+    241,
+    248,
+    252,
+    256,
+    257,
+    259,
+    260,
+    261,
+    262,
+    288,
+    289,
+    329,
+    333,
+    350,
+    360,
+    363,
+    368,
+    375,
+    377,
+    382,
+    388
+  ],
+  "excluded": [
+    {
+      "train_index": 1078,
+      "source": "oxford",
+      "id": "Abyssinian_177",
+      "calibration": false,
+      "reason": "within pool oxford Abyssinian_11"
+    },
+    {
+      "train_index": 1113,
+      "source": "oxford",
+      "id": "Abyssinian_122",
+      "calibration": false,
+      "reason": "within pool oxford Abyssinian_172"
+    },
+    {
+      "train_index": 1333,
+      "source": "oxford",
+      "id": "Bombay_139",
+      "calibration": false,
+      "reason": "held-out pets-test oxford Bombay_114"
+    },
+    {
+      "train_index": 1341,
+      "source": "oxford",
+      "id": "Bombay_157",
+      "calibration": false,
+      "reason": "within pool oxford Bombay_113"
+    },
+    {
+      "train_index": 1351,
+      "source": "oxford",
+      "id": "Bombay_136",
+      "calibration": false,
+      "reason": "within pool oxford Bombay_150"
+    },
+    {
+      "train_index": 1353,
+      "source": "oxford",
+      "id": "Bombay_132",
+      "calibration": true,
+      "reason": "held-out pets-val oxford Bombay_107"
+    },
+    {
+      "train_index": 1364,
+      "source": "oxford",
+      "id": "Bombay_19",
+      "calibration": false,
+      "reason": "held-out pets-val oxford Bombay_107"
+    },
+    {
+      "train_index": 1685,
+      "source": "oxford",
+      "id": "Persian_11",
+      "calibration": false,
+      "reason": "within pool oxford Persian_10"
+    },
+    {
+      "train_index": 1695,
+      "source": "oxford",
+      "id": "Ragdoll_160",
+      "calibration": false,
+      "reason": "within pool oxford Ragdoll_161"
+    },
+    {
+      "train_index": 1880,
+      "source": "oxford",
+      "id": "Siamese_203",
+      "calibration": false,
+      "reason": "held-out pets-test oxford Siamese_196"
+    },
+    {
+      "train_index": 2362,
+      "source": "oxford",
+      "id": "boxer_172",
+      "calibration": false,
+      "reason": "held-out pets-test oxford boxer_162"
+    },
+    {
+      "train_index": 2606,
+      "source": "oxford",
+      "id": "english_setter_151",
+      "calibration": false,
+      "reason": "within pool oxford english_setter_150"
+    },
+    {
+      "train_index": 2671,
+      "source": "oxford",
+      "id": "german_shorthaired_166",
+      "calibration": false,
+      "reason": "held-out pets-val oxford german_shorthaired_167"
+    },
+    {
+      "train_index": 2972,
+      "source": "oxford",
+      "id": "keeshond_151",
+      "calibration": false,
+      "reason": "within pool oxford keeshond_139"
+    },
+    {
+      "train_index": 3011,
+      "source": "oxford",
+      "id": "keeshond_170",
+      "calibration": false,
+      "reason": "held-out pets-test oxford keeshond_104"
+    },
+    {
+      "train_index": 3019,
+      "source": "oxford",
+      "id": "keeshond_101",
+      "calibration": false,
+      "reason": "held-out pets-test oxford keeshond_162"
+    },
+    {
+      "train_index": 3039,
+      "source": "oxford",
+      "id": "keeshond_167",
+      "calibration": false,
+      "reason": "held-out pets-val oxford keeshond_103"
+    },
+    {
+      "train_index": 3202,
+      "source": "oxford",
+      "id": "newfoundland_161",
+      "calibration": false,
+      "reason": "within pool oxford newfoundland_160"
+    },
+    {
+      "train_index": 3228,
+      "source": "oxford",
+      "id": "newfoundland_130",
+      "calibration": false,
+      "reason": "within pool oxford newfoundland_136"
+    },
+    {
+      "train_index": 3273,
+      "source": "oxford",
+      "id": "newfoundland_149",
+      "calibration": false,
+      "reason": "within pool oxford newfoundland_172"
+    },
+    {
+      "train_index": 3478,
+      "source": "oxford",
+      "id": "saint_bernard_175",
+      "calibration": false,
+      "reason": "within pool oxford saint_bernard_176"
+    },
+    {
+      "train_index": 3572,
+      "source": "oxford",
+      "id": "samoyed_173",
+      "calibration": false,
+      "reason": "within pool oxford samoyed_175"
+    },
+    {
+      "train_index": 3710,
+      "source": "oxford",
+      "id": "shiba_inu_186",
+      "calibration": false,
+      "reason": "held-out pets-val oxford shiba_inu_183"
+    },
+    {
+      "train_index": 3789,
+      "source": "oxford",
+      "id": "staffordshire_bull_terrier_156",
+      "calibration": false,
+      "reason": "within pool oxford staffordshire_bull_terrier_141"
+    },
+    {
+      "train_index": 3794,
+      "source": "oxford",
+      "id": "staffordshire_bull_terrier_163",
+      "calibration": false,
+      "reason": "held-out pets-test oxford staffordshire_bull_terrier_139"
+    },
+    {
+      "train_index": 3796,
+      "source": "oxford",
+      "id": "staffordshire_bull_terrier_173",
+      "calibration": false,
+      "reason": "held-out pets-test oxford staffordshire_bull_terrier_168"
+    },
+    {
+      "train_index": 3817,
+      "source": "oxford",
+      "id": "staffordshire_bull_terrier_149",
+      "calibration": false,
+      "reason": "within pool oxford staffordshire_bull_terrier_158"
+    },
+    {
+      "train_index": 3818,
+      "source": "oxford",
+      "id": "staffordshire_bull_terrier_155",
+      "calibration": false,
+      "reason": "within pool oxford staffordshire_bull_terrier_143"
+    },
+    {
+      "train_index": 3869,
+      "source": "oxford",
+      "id": "wheaten_terrier_114",
+      "calibration": false,
+      "reason": "within pool oxford wheaten_terrier_111"
+    },
+    {
+      "train_index": 3937,
+      "source": "oxford",
+      "id": "yorkshire_terrier_175",
+      "calibration": false,
+      "reason": "held-out pets-val oxford yorkshire_terrier_182"
+    },
+    {
+      "train_index": 3973,
+      "source": "oxford",
+      "id": "yorkshire_terrier_180",
+      "calibration": false,
+      "reason": "within pool oxford yorkshire_terrier_177"
+    },
+    {
+      "train_index": 7443,
+      "source": "train",
+      "id": "f13c7bd2ebfd29d1",
+      "calibration": false,
+      "reason": "held-out blind train c50720a6b96a125b"
+    },
+    {
+      "train_index": 8693,
+      "source": "coco-train",
+      "id": "000000383929",
+      "calibration": false,
+      "reason": "held-out field train 96326e1dc9949e92"
+    },
+    {
+      "train_index": 11172,
+      "source": "coco-train",
+      "id": "000000217040",
+      "calibration": false,
+      "reason": "within pool train 904a828416bb3830"
+    },
+    {
+      "train_index": 13097,
+      "source": "coco-train",
+      "id": "000000143358",
+      "calibration": false,
+      "reason": "within pool coco-train 000000395005"
+    },
+    {
+      "train_index": 13476,
+      "source": "coco-train",
+      "id": "000000119884",
+      "calibration": false,
+      "reason": "within pool train 93311c83facccb41"
+    },
+    {
+      "train_index": 14681,
+      "source": "coco-train",
+      "id": "000000102588",
+      "calibration": false,
+      "reason": "within pool coco-train 000000447978"
+    },
+    {
+      "train_index": 15343,
+      "source": "coco-train",
+      "id": "000000213677",
+      "calibration": false,
+      "reason": "within pool coco-train 000000006640"
+    },
+    {
+      "train_index": 15481,
+      "source": "coco-train",
+      "id": "000000167028",
+      "calibration": false,
+      "reason": "within pool coco-train 000000224112"
+    },
+    {
+      "train_index": 16857,
+      "source": "coco-train",
+      "id": "000000223726",
+      "calibration": false,
+      "reason": "held-out guard-oi train 805e96ff981d7c92"
+    },
+    {
+      "train_index": 17176,
+      "source": "coco-train",
+      "id": "000000052928",
+      "calibration": false,
+      "reason": "within pool coco-train 000000274917"
+    },
+    {
+      "train_index": 18854,
+      "source": "coco-train",
+      "id": "000000538113",
+      "calibration": false,
+      "reason": "within pool coco-train 000000500281"
+    },
+    {
+      "train_index": 20204,
+      "source": "coco-train",
+      "id": "000000333066",
+      "calibration": false,
+      "reason": "within pool coco-train 000000209185"
+    },
+    {
+      "train_index": 20272,
+      "source": "coco-train",
+      "id": "000000206801",
+      "calibration": false,
+      "reason": "within pool train c821014a26102090"
+    },
+    {
+      "train_index": 20928,
+      "source": "coco-train",
+      "id": "000000207782",
+      "calibration": false,
+      "reason": "within pool coco-train 000000536920"
+    },
+    {
+      "train_index": 21051,
+      "source": "coco-train",
+      "id": "000000393224",
+      "calibration": false,
+      "reason": "within pool coco-train 000000038670"
+    },
+    {
+      "train_index": 23277,
+      "source": "coco-train",
+      "id": "000000004259",
+      "calibration": false,
+      "reason": "within pool coco-train 000000447941"
+    },
+    {
+      "train_index": 23542,
+      "source": "coco-train",
+      "id": "000000175734",
+      "calibration": false,
+      "reason": "within pool coco-train 000000042680"
+    },
+    {
+      "train_index": 23743,
+      "source": "coco-train",
+      "id": "000000414296",
+      "calibration": false,
+      "reason": "within pool coco-train 000000539355"
+    },
+    {
+      "train_index": 23868,
+      "source": "coco-train",
+      "id": "000000284893",
+      "calibration": false,
+      "reason": "within pool coco-train 000000340602"
+    },
+    {
+      "train_index": 24714,
+      "source": "coco-train",
+      "id": "000000114141",
+      "calibration": false,
+      "reason": "within pool coco-train 000000241539"
+    },
+    {
+      "train_index": 24979,
+      "source": "coco-train",
+      "id": "000000178928",
+      "calibration": false,
+      "reason": "within pool coco-train 000000491223"
+    },
+    {
+      "train_index": 25057,
+      "source": "coco-train",
+      "id": "000000018529",
+      "calibration": false,
+      "reason": "within pool coco-train 000000401589"
+    },
+    {
+      "train_index": 25154,
+      "source": "coco-train",
+      "id": "000000323958",
+      "calibration": false,
+      "reason": "within pool coco-train 000000081885"
+    },
+    {
+      "train_index": 25248,
+      "source": "coco-train",
+      "id": "000000114697",
+      "calibration": false,
+      "reason": "within pool coco-train 000000085048"
+    },
+    {
+      "train_index": 27111,
+      "source": "coco-train",
+      "id": "000000119502",
+      "calibration": false,
+      "reason": "within pool coco-train 000000062297"
+    },
+    {
+      "train_index": 27130,
+      "source": "coco-train",
+      "id": "000000075910",
+      "calibration": false,
+      "reason": "within pool coco-train 000000092230"
+    },
+    {
+      "train_index": 27594,
+      "source": "coco-train",
+      "id": "000000426343",
+      "calibration": false,
+      "reason": "within pool coco-train 000000401032"
+    },
+    {
+      "train_index": 27885,
+      "source": "coco-train",
+      "id": "000000386937",
+      "calibration": false,
+      "reason": "within pool train d41e645912b32430"
+    },
+    {
+      "train_index": 28297,
+      "source": "coco-train",
+      "id": "000000046371",
+      "calibration": false,
+      "reason": "within pool coco-train 000000493659"
+    },
+    {
+      "train_index": 28938,
+      "source": "coco-train",
+      "id": "000000207584",
+      "calibration": false,
+      "reason": "within pool coco-train 000000279693"
+    },
+    {
+      "train_index": 29149,
+      "source": "coco-train",
+      "id": "000000343799",
+      "calibration": false,
+      "reason": "within pool coco-train 000000139494"
+    },
+    {
+      "train_index": 29258,
+      "source": "coco-train",
+      "id": "000000138482",
+      "calibration": false,
+      "reason": "within pool coco-train 000000450006"
+    },
+    {
+      "train_index": 29523,
+      "source": "coco-train",
+      "id": "000000450749",
+      "calibration": false,
+      "reason": "within pool coco-train 000000125727"
+    },
+    {
+      "train_index": 29694,
+      "source": "coco-train",
+      "id": "000000508741",
+      "calibration": false,
+      "reason": "within pool coco-train 000000388991"
+    },
+    {
+      "train_index": 29696,
+      "source": "coco-train",
+      "id": "000000102517",
+      "calibration": false,
+      "reason": "within pool coco-train 000000186226"
+    },
+    {
+      "train_index": 29711,
+      "source": "coco-train",
+      "id": "000000009878",
+      "calibration": false,
+      "reason": "within pool coco-train 000000141785"
+    },
+    {
+      "train_index": 30054,
+      "source": "coco-train",
+      "id": "000000396257",
+      "calibration": false,
+      "reason": "within pool coco-train 000000455340"
+    },
+    {
+      "train_index": 30129,
+      "source": "coco-train",
+      "id": "000000329687",
+      "calibration": false,
+      "reason": "within pool train d081338649ff1f64"
+    },
+    {
+      "train_index": 30358,
+      "source": "coco-train",
+      "id": "000000204074",
+      "calibration": false,
+      "reason": "within pool coco-train 000000444262"
+    },
+    {
+      "train_index": 30427,
+      "source": "coco-train",
+      "id": "000000487685",
+      "calibration": false,
+      "reason": "within pool coco-train 000000221303"
+    },
+    {
+      "train_index": 30637,
+      "source": "coco-train",
+      "id": "000000474054",
+      "calibration": false,
+      "reason": "within pool coco-train 000000239327"
+    },
+    {
+      "train_index": 30650,
+      "source": "coco-train",
+      "id": "000000393664",
+      "calibration": false,
+      "reason": "within pool coco-train 000000110170"
+    },
+    {
+      "train_index": 30756,
+      "source": "coco-train",
+      "id": "000000063077",
+      "calibration": false,
+      "reason": "within pool coco-train 000000462186"
+    },
+    {
+      "train_index": 31681,
+      "source": "coco-train",
+      "id": "000000575273",
+      "calibration": false,
+      "reason": "held-out guard-oi train c3e16949d96a9760"
+    },
+    {
+      "train_index": 33009,
+      "source": "coco-train",
+      "id": "000000039527",
+      "calibration": false,
+      "reason": "held-out blind validation b69b636eb4aa5cdb"
+    },
+    {
+      "train_index": 33197,
+      "source": "coco-train",
+      "id": "000000003382",
+      "calibration": false,
+      "reason": "within pool coco-train 000000445323"
+    },
+    {
+      "train_index": 33299,
+      "source": "coco-train",
+      "id": "000000267925",
+      "calibration": false,
+      "reason": "within pool coco-train 000000458543"
+    },
+    {
+      "train_index": 33445,
+      "source": "coco-train",
+      "id": "000000283960",
+      "calibration": false,
+      "reason": "within pool coco-train 000000372113"
+    },
+    {
+      "train_index": 33616,
+      "source": "coco-train",
+      "id": "000000139571",
+      "calibration": false,
+      "reason": "within pool coco-train 000000022850"
+    },
+    {
+      "train_index": 34081,
+      "source": "coco-train",
+      "id": "000000225443",
+      "calibration": false,
+      "reason": "within pool coco-train 000000254071"
+    },
+    {
+      "train_index": 34399,
+      "source": "coco-train",
+      "id": "000000057767",
+      "calibration": false,
+      "reason": "within pool coco-train 000000285360"
+    },
+    {
+      "train_index": 35139,
+      "source": "coco-train",
+      "id": "000000406011",
+      "calibration": false,
+      "reason": "within pool coco-train 000000369966"
+    },
+    {
+      "train_index": 35647,
+      "source": "coco-train",
+      "id": "000000260439",
+      "calibration": false,
+      "reason": "within pool coco-train 000000273555"
+    },
+    {
+      "train_index": 35815,
+      "source": "coco-train",
+      "id": "000000367611",
+      "calibration": false,
+      "reason": "within pool coco-train 000000402172"
+    },
+    {
+      "train_index": 35955,
+      "source": "coco-train",
+      "id": "000000075002",
+      "calibration": false,
+      "reason": "within pool coco-train 000000217583"
+    },
+    {
+      "train_index": 35974,
+      "source": "coco-train",
+      "id": "000000314065",
+      "calibration": false,
+      "reason": "within pool coco-train 000000049458"
+    },
+    {
+      "train_index": 36072,
+      "source": "coco-train",
+      "id": "000000308251",
+      "calibration": false,
+      "reason": "within pool coco-train 000000052631"
+    },
+    {
+      "train_index": 36282,
+      "source": "coco-train",
+      "id": "000000168353",
+      "calibration": false,
+      "reason": "within pool coco-train 000000120357"
+    },
+    {
+      "train_index": 36397,
+      "source": "coco-train",
+      "id": "000000062324",
+      "calibration": false,
+      "reason": "within pool coco-train 000000154345"
+    },
+    {
+      "train_index": 36841,
+      "source": "coco-train",
+      "id": "000000237363",
+      "calibration": false,
+      "reason": "within pool coco-train 000000173425"
+    },
+    {
+      "train_index": 36999,
+      "source": "coco-train",
+      "id": "000000177011",
+      "calibration": false,
+      "reason": "within pool coco-train 000000008520"
+    },
+    {
+      "train_index": 37354,
+      "source": "coco-train",
+      "id": "000000023587",
+      "calibration": false,
+      "reason": "within pool coco-train 000000386764"
+    },
+    {
+      "train_index": 37356,
+      "source": "coco-train",
+      "id": "000000281790",
+      "calibration": false,
+      "reason": "within pool coco-train 000000286116"
+    },
+    {
+      "train_index": 38341,
+      "source": "coco-train",
+      "id": "000000078400",
+      "calibration": false,
+      "reason": "within pool coco-train 000000336027"
+    },
+    {
+      "train_index": 38792,
+      "source": "coco-train",
+      "id": "000000075906",
+      "calibration": false,
+      "reason": "within pool coco-train 000000181383"
+    },
+    {
+      "train_index": 39432,
+      "source": "coco-train",
+      "id": "000000465412",
+      "calibration": false,
+      "reason": "within pool coco-train 000000465198"
+    },
+    {
+      "train_index": 39497,
+      "source": "coco-train",
+      "id": "000000088928",
+      "calibration": false,
+      "reason": "within pool coco-train 000000111188"
+    },
+    {
+      "train_index": 39890,
+      "source": "coco-train",
+      "id": "000000131580",
+      "calibration": false,
+      "reason": "within pool coco-train 000000416549"
+    },
+    {
+      "train_index": 40473,
+      "source": "coco-train",
+      "id": "000000401557",
+      "calibration": false,
+      "reason": "within pool coco-train 000000056636"
+    },
+    {
+      "train_index": 40911,
+      "source": "coco-train",
+      "id": "000000400107",
+      "calibration": false,
+      "reason": "within pool coco-train 000000008794"
+    },
+    {
+      "train_index": 41187,
+      "source": "coco-train",
+      "id": "000000469014",
+      "calibration": false,
+      "reason": "within pool coco-train 000000469293"
+    },
+    {
+      "train_index": 41192,
+      "source": "coco-train",
+      "id": "000000271043",
+      "calibration": false,
+      "reason": "within pool train 88c46ddeda9b8e81"
+    },
+    {
+      "train_index": 41419,
+      "source": "coco-train",
+      "id": "000000110596",
+      "calibration": false,
+      "reason": "within pool coco-train 000000200149"
+    },
+    {
+      "train_index": 41420,
+      "source": "coco-train",
+      "id": "000000103231",
+      "calibration": false,
+      "reason": "within pool coco-train 000000202209"
+    },
+    {
+      "train_index": 42905,
+      "source": "coco-train",
+      "id": "000000102834",
+      "calibration": false,
+      "reason": "within pool coco-train 000000519398"
+    },
+    {
+      "train_index": 43378,
+      "source": "coco-train",
+      "id": "000000149357",
+      "calibration": false,
+      "reason": "within pool coco-train 000000526085"
+    },
+    {
+      "train_index": 46717,
+      "source": "train",
+      "id": "1bed9d333a52771d",
+      "calibration": false,
+      "reason": "within pool coco-train 000000504774"
+    },
+    {
+      "train_index": 47677,
+      "source": "train",
+      "id": "01cac896787bc5a9",
+      "calibration": false,
+      "reason": "within pool train da938b67476edbe0"
+    },
+    {
+      "train_index": 48515,
+      "source": "train",
+      "id": "c6341aa68b7c120c",
+      "calibration": false,
+      "reason": "within pool train 026836c48efd8c33"
+    },
+    {
+      "train_index": 48773,
+      "source": "train",
+      "id": "3e3c10f468f533cb",
+      "calibration": false,
+      "reason": "held-out guard-oi train ba0695a6ce110022"
+    },
+    {
+      "train_index": 48931,
+      "source": "train",
+      "id": "4ef7498c330066e5",
+      "calibration": false,
+      "reason": "within pool coco-train 000000445187"
+    },
+    {
+      "train_index": 49353,
+      "source": "train",
+      "id": "c86ef670cd6ba836",
+      "calibration": false,
+      "reason": "within pool train c50a0a123b62325a"
+    },
+    {
+      "train_index": 49529,
+      "source": "train",
+      "id": "61021201b05335d9",
+      "calibration": false,
+      "reason": "within pool coco-train 000000124002"
+    },
+    {
+      "train_index": 49755,
+      "source": "train",
+      "id": "e80dbdee4cf9a4b0",
+      "calibration": false,
+      "reason": "within pool train 5b8ca66fc35a60b3"
+    },
+    {
+      "train_index": 50666,
+      "source": "train",
+      "id": "cb429af827b4cede",
+      "calibration": false,
+      "reason": "within pool train 75ffda6e2d636931"
+    },
+    {
+      "train_index": 50768,
+      "source": "train",
+      "id": "06e43e81ff4d9264",
+      "calibration": false,
+      "reason": "within pool train 0805cd2da8d23aab"
+    },
+    {
+      "train_index": 50812,
+      "source": "train",
+      "id": "76b9e69b6c1cb5bf",
+      "calibration": false,
+      "reason": "within pool train 962eea7fd0f253ea"
+    },
+    {
+      "train_index": 51536,
+      "source": "train",
+      "id": "e17cf378863f6205",
+      "calibration": false,
+      "reason": "within pool train 7d6c45dac1001d2d"
+    },
+    {
+      "train_index": 51638,
+      "source": "train",
+      "id": "4419503160757369",
+      "calibration": false,
+      "reason": "within pool train 6a2464e92c4e6e93"
+    },
+    {
+      "train_index": 51746,
+      "source": "train",
+      "id": "0a9e52ba080cd9d7",
+      "calibration": false,
+      "reason": "within pool train 417050b51b8d34c4"
+    },
+    {
+      "train_index": 51849,
+      "source": "train",
+      "id": "107c7b7451e49b80",
+      "calibration": false,
+      "reason": "held-out field train 9e55cb935ff0a424"
+    },
+    {
+      "train_index": 51977,
+      "source": "train",
+      "id": "07fad45921461e64",
+      "calibration": false,
+      "reason": "within pool train 00986260203813ff"
+    },
+    {
+      "train_index": 52465,
+      "source": "train",
+      "id": "39f687d802a26635",
+      "calibration": false,
+      "reason": "within pool train 09efd492c6f2a763"
+    },
+    {
+      "train_index": 52629,
+      "source": "train",
+      "id": "c3f60003b8bb2ce5",
+      "calibration": false,
+      "reason": "within pool train dcabf94c1ef65af7"
+    },
+    {
+      "train_index": 52913,
+      "source": "train",
+      "id": "88f30c0c55b0d2cd",
+      "calibration": false,
+      "reason": "within pool train 497e124f6914389b"
+    },
+    {
+      "train_index": 53320,
+      "source": "train",
+      "id": "b9dcbb1e3551a143",
+      "calibration": false,
+      "reason": "within pool train 03d69d62b8638bb2"
+    },
+    {
+      "train_index": 53930,
+      "source": "train",
+      "id": "665df34a8cdde8a4",
+      "calibration": false,
+      "reason": "within pool coco-train 000000106900"
+    },
+    {
+      "train_index": 54120,
+      "source": "train",
+      "id": "4fa6bb1c4f377714",
+      "calibration": false,
+      "reason": "within pool train efa15f5df1b57f6f"
+    },
+    {
+      "train_index": 55368,
+      "source": "train",
+      "id": "9b616c3690738987",
+      "calibration": false,
+      "reason": "within pool oxford great_pyrenees_139"
+    },
+    {
+      "train_index": 57170,
+      "source": "train",
+      "id": "0092a3d573ca4cd3",
+      "calibration": false,
+      "reason": "within pool coco-train 000000146163"
+    },
+    {
+      "train_index": 57829,
+      "source": "train",
+      "id": "0128e010fcca219d",
+      "calibration": false,
+      "reason": "within pool train b80d7cdf4804fd00"
+    },
+    {
+      "train_index": 58286,
+      "source": "train",
+      "id": "be9e9ed5b6de6711",
+      "calibration": false,
+      "reason": "within pool coco-train 000000048014"
+    },
+    {
+      "train_index": 58741,
+      "source": "train",
+      "id": "38c7738e3e76e19d",
+      "calibration": false,
+      "reason": "within pool train 627ae0276e5d5360"
+    },
+    {
+      "train_index": 59605,
+      "source": "train",
+      "id": "00db278f9e2dc727",
+      "calibration": false,
+      "reason": "within pool train f7a1ec4c53446ef1"
+    },
+    {
+      "train_index": 59890,
+      "source": "train",
+      "id": "47686be43c6109e0",
+      "calibration": false,
+      "reason": "within pool train 1600769021edc7ba"
+    },
+    {
+      "train_index": 60042,
+      "source": "train",
+      "id": "fcb00b82ae94fa9e",
+      "calibration": false,
+      "reason": "within pool train 4d150ecd1c74d496"
+    },
+    {
+      "train_index": 60069,
+      "source": "train",
+      "id": "3895abfa0b23c5f2",
+      "calibration": false,
+      "reason": "within pool train 19beb0986ef5181e"
+    },
+    {
+      "train_index": 60203,
+      "source": "train",
+      "id": "2f013f50e5567c67",
+      "calibration": false,
+      "reason": "within pool train 3e975eae81cf9800"
+    },
+    {
+      "train_index": 60982,
+      "source": "train",
+      "id": "90bbe2e25ad436e1",
+      "calibration": false,
+      "reason": "within pool train d220b32de59a04d8"
+    },
+    {
+      "train_index": 61451,
+      "source": "train",
+      "id": "1e6f6f4f894d4637",
+      "calibration": false,
+      "reason": "within pool train 2c65152102153c41"
+    },
+    {
+      "train_index": 62144,
+      "source": "train",
+      "id": "37cde8dd99c41296",
+      "calibration": false,
+      "reason": "held-out select train 8b24afcbd3b083a6"
+    },
+    {
+      "train_index": 65183,
+      "source": "train",
+      "id": "5127ce03b430b18a",
+      "calibration": false,
+      "reason": "within pool train 3c0c446cdefd93f7"
+    },
+    {
+      "train_index": 65282,
+      "source": "train",
+      "id": "a20c04e77d3b0575",
+      "calibration": false,
+      "reason": "within pool train f153cbfdeb1a617a"
+    },
+    {
+      "train_index": 65784,
+      "source": "train",
+      "id": "121ff91015f471f4",
+      "calibration": false,
+      "reason": "held-out blind train c9365547fe5adebe"
+    },
+    {
+      "train_index": 65888,
+      "source": "train",
+      "id": "cd12dc46c00a0a80",
+      "calibration": false,
+      "reason": "within pool train a0c0db0025902a4e"
+    },
+    {
+      "train_index": 66292,
+      "source": "train",
+      "id": "d763033c46fd2c18",
+      "calibration": false,
+      "reason": "within pool train 37dd70b80a74c86a"
+    },
+    {
+      "train_index": 66339,
+      "source": "train",
+      "id": "b00749d3fe30a508",
+      "calibration": false,
+      "reason": "within pool train c2bec5c42613ac96"
+    },
+    {
+      "train_index": 66667,
+      "source": "train",
+      "id": "44194d090e3d6295",
+      "calibration": false,
+      "reason": "within pool train da89fc36c2034806"
+    },
+    {
+      "train_index": 67574,
+      "source": "train",
+      "id": "e81ffbe78985e923",
+      "calibration": false,
+      "reason": "within pool train 1db56e459fcb81a7"
+    },
+    {
+      "train_index": 67577,
+      "source": "train",
+      "id": "9208d12793d33fe2",
+      "calibration": false,
+      "reason": "within pool coco-train 000000184224"
+    },
+    {
+      "train_index": 67654,
+      "source": "train",
+      "id": "f0c6c54f2b2c6e33",
+      "calibration": false,
+      "reason": "within pool train 8f04b00ec7e979dc"
+    },
+    {
+      "train_index": 67894,
+      "source": "train",
+      "id": "ba037324c9686f7b",
+      "calibration": false,
+      "reason": "within pool train a08e1a4fa027c572"
+    },
+    {
+      "train_index": 68133,
+      "source": "train",
+      "id": "3f5cd19e9fd9da8e",
+      "calibration": false,
+      "reason": "within pool coco-train 000000345388"
+    },
+    {
+      "train_index": 68449,
+      "source": "train",
+      "id": "83749606ae29a59e",
+      "calibration": false,
+      "reason": "within pool train 44cbec955f98cfdb"
+    },
+    {
+      "train_index": 68469,
+      "source": "train",
+      "id": "4c8d461d32030478",
+      "calibration": false,
+      "reason": "within pool train 91be91a1673dc979"
+    },
+    {
+      "train_index": 69119,
+      "source": "train",
+      "id": "511051e6b8a9e863",
+      "calibration": false,
+      "reason": "within pool train c72eba41601b583e"
+    },
+    {
+      "train_index": 70366,
+      "source": "train",
+      "id": "959c94032bf5fce2",
+      "calibration": false,
+      "reason": "within pool train d8ace99059ce2a06"
+    },
+    {
+      "train_index": 70491,
+      "source": "train",
+      "id": "8fcce4d381045dc1",
+      "calibration": false,
+      "reason": "held-out unseen train be0b9c06c68eb890"
+    },
+    {
+      "train_index": 70807,
+      "source": "train",
+      "id": "3cf982cc8ca6bf00",
+      "calibration": false,
+      "reason": "within pool coco-train 000000093430"
+    },
+    {
+      "train_index": 71716,
+      "source": "train",
+      "id": "a419049166a59ad0",
+      "calibration": false,
+      "reason": "within pool coco-train 000000504585"
+    },
+    {
+      "train_index": 72697,
+      "source": "train",
+      "id": "4cb428c8eb969142",
+      "calibration": false,
+      "reason": "within pool train 732382e4502bf1d2"
+    },
+    {
+      "train_index": 79320,
+      "source": "train",
+      "id": "d26639f6784ae330",
+      "calibration": false,
+      "reason": "within pool coco-train 000000496353"
+    },
+    {
+      "train_index": 81020,
+      "source": "train",
+      "id": "899cef068844ac12",
+      "calibration": false,
+      "reason": "within pool coco-train 000000469145"
+    },
+    {
+      "train_index": 81109,
+      "source": "train",
+      "id": "844876a43f91e4e0",
+      "calibration": false,
+      "reason": "within pool train 9987d3d1faf27360"
+    },
+    {
+      "train_index": 83206,
+      "source": "train",
+      "id": "b61881a14ef91011",
+      "calibration": false,
+      "reason": "within pool train e2ba4791f63d86b1"
+    },
+    {
+      "train_index": 86094,
+      "source": "train",
+      "id": "1bfc43e34d7004b7",
+      "calibration": false,
+      "reason": "within pool coco-train 000000328940"
+    },
+    {
+      "train_index": 87785,
+      "source": "train",
+      "id": "d1b12ad09967db00",
+      "calibration": false,
+      "reason": "within pool train b95472b5f9099a50"
+    },
+    {
+      "train_index": 89296,
+      "source": "train",
+      "id": "b99e3b04281cb2e2",
+      "calibration": false,
+      "reason": "within pool train bc7621ff31941b40"
+    },
+    {
+      "train_index": 90137,
+      "source": "train",
+      "id": "f1f0325f4d9ceac1",
+      "calibration": false,
+      "reason": "within pool train f12cc1a0183f9e31"
+    },
+    {
+      "train_index": 94606,
+      "source": "coco-train",
+      "id": "000000374181",
+      "calibration": false,
+      "reason": "within pool coco-train 000000411341"
+    },
+    {
+      "train_index": 95134,
+      "source": "coco-train",
+      "id": "000000248315",
+      "calibration": false,
+      "reason": "within pool coco-train 000000024310"
+    },
+    {
+      "train_index": 95270,
+      "source": "coco-train",
+      "id": "000000430192",
+      "calibration": false,
+      "reason": "within pool coco-train 000000514650"
+    },
+    {
+      "train_index": 95910,
+      "source": "coco-train",
+      "id": "000000405906",
+      "calibration": false,
+      "reason": "within pool coco-train 000000478992"
+    },
+    {
+      "train_index": 96092,
+      "source": "coco-train",
+      "id": "000000340200",
+      "calibration": false,
+      "reason": "within pool coco-train 000000475813"
+    },
+    {
+      "train_index": 96876,
+      "source": "coco-train",
+      "id": "000000556751",
+      "calibration": false,
+      "reason": "within pool coco-train 000000551107"
+    },
+    {
+      "train_index": 97465,
+      "source": "coco-train",
+      "id": "000000549496",
+      "calibration": false,
+      "reason": "within pool coco-train 000000085948"
+    },
+    {
+      "train_index": 98491,
+      "source": "coco-train",
+      "id": "000000314645",
+      "calibration": false,
+      "reason": "within pool coco-train 000000249672"
+    },
+    {
+      "train_index": 99359,
+      "source": "coco-train",
+      "id": "000000127842",
+      "calibration": false,
+      "reason": "within pool coco-train 000000130062"
+    },
+    {
+      "train_index": 99515,
+      "source": "coco-train",
+      "id": "000000364567",
+      "calibration": false,
+      "reason": "within pool coco-train 000000082740"
+    },
+    {
+      "train_index": 99706,
+      "source": "coco-train",
+      "id": "000000111425",
+      "calibration": false,
+      "reason": "within pool coco-train 000000541531"
+    }
+  ]
+}

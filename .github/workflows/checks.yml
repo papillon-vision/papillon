@@ -1,0 +1,33 @@
+name: Papillon checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.9.1
+          python -m pip install -r requirements.txt safetensors==0.8.0
+      - name: Check model, coordinates and native errors
+        run: |
+          python tests/smoke.py
+          python training/test_variants.py
+          clang -std=c11 -Wall -Wextra -Werror -O3 -ffp-contract=off runtime.c examples/focus.c -lm -o focus
+          node browser/test.mjs model/papillon.pfl
+      - name: Test release packages
+        run: |
+          python hub/prepare.py build/hub
+          python tests/release.py build/hub

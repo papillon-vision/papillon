@@ -1,0 +1,105 @@
+{
+  "model": "Papillon refine_heads C",
+  "model_sha256": "4642e7b846719ae93033c639e4dc3d83727bfa684fffed19cc8e5a58bc2e3b97",
+  "runtime_sha256": "99617396b5b3730fb2c2ba034b889c85a4e8b85c57c5cf05651e7ce169002f4e",
+  "runtime_header_sha256": "791406a9c888c17bbe73633577a6f00a0a9db0ffc96a8cd35d533783b5d88576",
+  "decoder": "pfl_point_prior",
+  "environment": {
+    "architecture": "arm64",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "python": "3.13.18",
+    "numpy": "2.3.4",
+    "pillow": "12.0.0",
+    "jpeg": "6.2",
+    "libjpeg_turbo": "3.1.2"
+  },
+  "manifest_sha256": {
+    "data/unseen.json": "83e8e1d3e17396138a6c540dcd153a1323099c65a20bc36b669e5605a924a633",
+    "data/field.json": "9ffe622647ade3f2e1bd0b92e3caa0af0221dff9934cc0be9f2bc1781529d519",
+    "data/blind.json": "837d06c5c22a0a665f3868cfbf4d1a4f511481bae888dd501efa2d9a2f09cef3",
+    "data/heads.json": "eebd9f56f5e5adb2f6b01811fd8efc639156b99fbe278afbd8b37b35f90ec79f",
+    "data/pets-test.json": "11d37abf8406fcb4e2abf44a8e7c9620ac49f6d0b540f446b899b75c1abc77de",
+    "results/coco-val-eyes.json": "ca613fc0a3f3f90b23c5327681abc567bb826857e1048f4ef1029a5b110a5781",
+    "results/mixed-pets.json": "9227f4a2c17bb4d7c8f6d915f89eccede79f6f120a9be523a0495d741ea7ec13"
+  },
+  "results": [
+    {
+      "scenario": "core-7200",
+      "photos": 7200,
+      "hits": 6068,
+      "percent": 84.28
+    },
+    {
+      "scenario": "face",
+      "photos": 2250,
+      "hits": 1899,
+      "percent": 84.4
+    },
+    {
+      "scenario": "group",
+      "photos": 1600,
+      "hits": 1374,
+      "percent": 85.88
+    },
+    {
+      "scenario": "pet",
+      "photos": 2250,
+      "hits": 2147,
+      "percent": 95.42
+    },
+    {
+      "scenario": "mixed-face",
+      "photos": 550,
+      "hits": 426,
+      "percent": 77.45
+    },
+    {
+      "scenario": "mixed-pet",
+      "photos": 550,
+      "hits": 146,
+      "percent": 26.55
+    },
+    {
+      "scenario": "mixed-either",
+      "photos": 550,
+      "hits": 512,
+      "percent": 93.09
+    },
+    {
+      "scenario": "partial-pet",
+      "photos": 550,
+      "hits": 222,
+      "percent": 40.36
+    },
+    {
+      "scenario": "heads-54",
+      "photos": 54,
+      "hits": 50,
+      "percent": 92.59
+    },
+    {
+      "scenario": "oxford-pet-heads",
+      "photos": 369,
+      "hits": 346,
+      "percent": 93.77
+    },
+    {
+      "scenario": "coco-val2017-eye-pairs",
+      "photos": 1477,
+      "hits": 676,
+      "percent": 45.77
+    },
+    {
+      "scenario": "unseen-clean",
+      "photos": 1800,
+      "hits": 1506,
+      "percent": 83.67
+    },
+    {
+      "scenario": "unseen-synthetic-dark",
+      "photos": 1800,
+      "hits": 1297,
+      "percent": 72.06
+    }
+  ]
+}

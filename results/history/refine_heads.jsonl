@@ -1,0 +1,4 @@
+{"epoch": 1, "loss": 3.6388, "seconds": 32.16, "select": 622, "pet_heads": 348, "score": 0.818897, "saved": true}
+{"epoch": 2, "loss": 3.5993, "seconds": 32.02, "select": 643, "pet_heads": 350, "score": 0.83994, "saved": true}
+{"epoch": 3, "loss": 3.5808, "seconds": 32.05, "select": 635, "pet_heads": 349, "score": 0.831762, "saved": false}
+{"epoch": 4, "loss": 3.5716, "seconds": 32.05, "select": 638, "pet_heads": 351, "score": 0.83593, "saved": false}

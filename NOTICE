@@ -1,0 +1,12 @@
+Papillon
+Copyright 2026 Papillon contributors
+
+The Apache License 2.0 applies to Papillon’s original source code,
+documentation, compiled runtime and model weights, including the PyTorch,
+SafeTensors and PFL1 representations.
+
+Third-party photographs and annotations retain their own terms. See DATA.md
+and web/credits.html in the source repository. The static demo includes
+credits.html. The sample photo in the model package is Dog in Chacachacare
+by Wilfredor (CC0 1.0).
+https://commons.wikimedia.org/wiki/File:Dog_in_Chacachacare.jpg

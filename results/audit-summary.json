@@ -1,0 +1,42 @@
+{
+  "training": 99985,
+  "internal_pairs": 388,
+  "manifest_sha256": "e58ca6bb19e7edcbad2941a71f909804dc7e8033834d236ef504d8f20e33c4e2",
+  "min_gradient_cosine": 0.55,
+  "oxford_same_breed_minima": [
+    0.55,
+    0.45,
+    0.3
+  ],
+  "held": {
+    "select": 800,
+    "pets-val": 369,
+    "unseen": 1800,
+    "field": 1800,
+    "blind": 3600,
+    "pets-test": 369,
+    "heads": 54,
+    "guard-oi": 1397
+  },
+  "exact_overlaps": 0,
+  "calibration": 320,
+  "strata": 17,
+  "sampled": 68,
+  "metric": "Centered grayscale cosine on unpadded thumbnails, direct and reflected",
+  "min_12x8": 0.85,
+  "min_36x24": 0.72,
+  "pairs": 53,
+  "training_flagged": 44,
+  "held_flagged": 33,
+  "by_split": {
+    "pets-test": 8,
+    "pets-val": 6,
+    "guard-oi": 17,
+    "blind": 9,
+    "field": 5,
+    "unseen": 3,
+    "select": 5
+  },
+  "calibration_flagged": 1,
+  "limitations": "Review pairs visually. Similarity alone does not prove identity. Crops, shifts and different views may be missed."
+}

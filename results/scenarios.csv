@@ -1,0 +1,14 @@
+scenario,photos,hits,percent
+core-7200,7200,6068,84.28
+face,2250,1899,84.40
+group,1600,1374,85.88
+pet,2250,2147,95.42
+mixed-face,550,426,77.45
+mixed-pet,550,146,26.55
+mixed-either,550,512,93.09
+partial-pet,550,222,40.36
+heads-54,54,50,92.59
+oxford-pet-heads,369,346,93.77
+coco-val2017-eye-pairs,1477,676,45.77
+unseen-clean,1800,1506,83.67
+unseen-synthetic-dark,1800,1297,72.06

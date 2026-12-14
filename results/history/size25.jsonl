@@ -1,0 +1,10 @@
+{"epoch": 1, "loss": 4.5067, "seconds": 60.98, "select": 511, "pet_heads": 312, "score": 0.690445, "saved": true}
+{"epoch": 2, "loss": 4.0751, "seconds": 61.84, "select": 562, "pet_heads": 320, "score": 0.743677, "saved": true}
+{"epoch": 3, "loss": 3.9312, "seconds": 61.17, "select": 577, "pet_heads": 323, "score": 0.759772, "saved": true}
+{"epoch": 4, "loss": 3.8592, "seconds": 61.0, "select": 583, "pet_heads": 318, "score": 0.76201, "saved": true}
+{"epoch": 5, "loss": 3.8105, "seconds": 61.88, "select": 602, "pet_heads": 301, "score": 0.768305, "saved": true}
+{"epoch": 6, "loss": 3.7675, "seconds": 55.94, "select": 594, "pet_heads": 327, "score": 0.77842, "saved": true}
+{"epoch": 7, "loss": 3.7337, "seconds": 55.91, "select": 619, "pet_heads": 319, "score": 0.796437, "saved": true}
+{"epoch": 8, "loss": 3.7067, "seconds": 55.17, "select": 618, "pet_heads": 323, "score": 0.79821, "saved": true}
+{"epoch": 9, "loss": 3.6871, "seconds": 54.83, "select": 622, "pet_heads": 328, "score": 0.805347, "saved": true}
+{"epoch": 10, "loss": 3.6723, "seconds": 54.74, "select": 624, "pet_heads": 327, "score": 0.806545, "saved": true}

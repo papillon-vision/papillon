@@ -1,0 +1,278 @@
+{
+  "pairs": [
+    [
+      {
+        "name": "size50",
+        "config": {
+          "name": "size50",
+          "arch": "overlap",
+          "init": null,
+          "threads": 5,
+          "pool": "clean/50k",
+          "sets": [
+            "train",
+            "pets-train",
+            "extra"
+          ],
+          "epochs": 10,
+          "lr": 0.003,
+          "seed": 143,
+          "data_seed": 143,
+          "head_weight": 1.0
+        },
+        "weights": {
+          "best.pt": "b2fb47d27820c33a99a403f90e8c337dc88712d21d3ff1d4e647886498147204",
+          "best.pfl": "b81f91910a1d2ca5dd4ca1bd37f9a9a934dc864a7dfc7830971f5c4a914d3349"
+        },
+        "parameters": 53217,
+        "bytes": 55344,
+        "workspace": 62848,
+        "epoch": 10,
+        "select": {
+          "n": 800,
+          "fp32": 639,
+          "c": 636
+        },
+        "pets-val": {
+          "n": 369,
+          "fp32": 326,
+          "c": 326
+        },
+        "fp32": 0.8199297086720868,
+        "c": 0.8171172086720867,
+        "n": 50000,
+        "manifest": "8a195fc941857a734751bb36e0af6c394ebd001d68e563b654b5e14ebd06ac28",
+        "steps": 7820,
+        "seconds": 1096.31
+      },
+      {
+        "name": "short_143",
+        "config": {
+          "name": "short_143",
+          "arch": "overlap",
+          "init": null,
+          "threads": 5,
+          "pool": "clean",
+          "sets": [
+            "train",
+            "pets-train",
+            "extra"
+          ],
+          "epochs": 5,
+          "lr": 0.003,
+          "seed": 143,
+          "data_seed": 143,
+          "head_weight": 1.0
+        },
+        "weights": {
+          "best.pt": "a464a3dd6d4c4fbdc5d3c9cbb8134f962572d9ebe64eac086175152552457ac8",
+          "best.pfl": "7104655eaf6f00c7df0793c763eb57ad8dea33b141f82a5ce19e615633abf9e3"
+        },
+        "parameters": 53217,
+        "bytes": 55344,
+        "workspace": 62848,
+        "epoch": 4,
+        "select": {
+          "n": 800,
+          "fp32": 624,
+          "c": 620
+        },
+        "pets-val": {
+          "n": 369,
+          "fp32": 330,
+          "c": 330
+        },
+        "fp32": 0.8085772357723577,
+        "c": 0.8048272357723578,
+        "n": 99804,
+        "manifest": "af92840f706616d66a737ff892d3d08fcffaff6a54aa35fc8298e5599dd88c59",
+        "steps": 7800,
+        "seconds": 1118.76
+      }
+    ],
+    [
+      {
+        "name": "medium_144",
+        "config": {
+          "name": "medium_144",
+          "arch": "overlap",
+          "init": null,
+          "threads": 5,
+          "pool": "clean/50k",
+          "sets": [
+            "train",
+            "pets-train",
+            "extra"
+          ],
+          "epochs": 10,
+          "lr": 0.003,
+          "seed": 144,
+          "data_seed": 144,
+          "head_weight": 1.0
+        },
+        "weights": {
+          "best.pt": "caad2eaf9cee7bb1b5a3a5ac39d8b8188f9db054ad6ab89b4d5d5f6bfc39e6ea",
+          "best.pfl": "4d79003301210af3112fe59520879597f2c90f07d523dee3a08803e664cd2b39"
+        },
+        "parameters": 53217,
+        "bytes": 55344,
+        "workspace": 62848,
+        "epoch": 9,
+        "select": {
+          "n": 800,
+          "fp32": 632,
+          "c": 633
+        },
+        "pets-val": {
+          "n": 369,
+          "fp32": 320,
+          "c": 319
+        },
+        "fp32": 0.8093021680216803,
+        "c": 0.8095621612466124,
+        "n": 50000,
+        "manifest": "8a195fc941857a734751bb36e0af6c394ebd001d68e563b654b5e14ebd06ac28",
+        "steps": 7820,
+        "seconds": 1099.05
+      },
+      {
+        "name": "short_144",
+        "config": {
+          "name": "short_144",
+          "arch": "overlap",
+          "init": null,
+          "threads": 5,
+          "pool": "clean",
+          "sets": [
+            "train",
+            "pets-train",
+            "extra"
+          ],
+          "epochs": 5,
+          "lr": 0.003,
+          "seed": 144,
+          "data_seed": 144,
+          "head_weight": 1.0
+        },
+        "weights": {
+          "best.pt": "893356ca0b38f0c9e7d2b74ae0c5579c28633ee78ca4d2caebbec3b8c6b2f6f2",
+          "best.pfl": "ccf9651fc4cbad3b7bb1ca460e90c076445cf582fc982beb1f2168cd6c701375"
+        },
+        "parameters": 53217,
+        "bytes": 55344,
+        "workspace": 62848,
+        "epoch": 4,
+        "select": {
+          "n": 800,
+          "fp32": 628,
+          "c": 628
+        },
+        "pets-val": {
+          "n": 369,
+          "fp32": 323,
+          "c": 324
+        },
+        "fp32": 0.8075846883468835,
+        "c": 0.8082621951219512,
+        "n": 99804,
+        "manifest": "af92840f706616d66a737ff892d3d08fcffaff6a54aa35fc8298e5599dd88c59",
+        "steps": 7800,
+        "seconds": 1091.55
+      }
+    ],
+    [
+      {
+        "name": "medium_145",
+        "config": {
+          "name": "medium_145",
+          "arch": "overlap",
+          "init": null,
+          "threads": 5,
+          "pool": "clean/50k",
+          "sets": [
+            "train",
+            "pets-train",
+            "extra"
+          ],
+          "epochs": 10,
+          "lr": 0.003,
+          "seed": 145,
+          "data_seed": 145,
+          "head_weight": 1.0
+        },
+        "weights": {
+          "best.pt": "c475736b7bbd7416bc6af772ec66793a00a55a9418729feaf4eacf002c8ff81c",
+          "best.pfl": "e26c6c33577b41ef9369c871ba2f73fdc358e9f7f3b16f41eb501e22a29eaab1"
+        },
+        "parameters": 53217,
+        "bytes": 55344,
+        "workspace": 62848,
+        "epoch": 9,
+        "select": {
+          "n": 800,
+          "fp32": 632,
+          "c": 630
+        },
+        "pets-val": {
+          "n": 369,
+          "fp32": 330,
+          "c": 328
+        },
+        "fp32": 0.8160772357723578,
+        "c": 0.8128472222222222,
+        "n": 50000,
+        "manifest": "8a195fc941857a734751bb36e0af6c394ebd001d68e563b654b5e14ebd06ac28",
+        "steps": 7820,
+        "seconds": 1096.23
+      },
+      {
+        "name": "short_145",
+        "config": {
+          "name": "short_145",
+          "arch": "overlap",
+          "init": null,
+          "threads": 5,
+          "pool": "clean",
+          "sets": [
+            "train",
+            "pets-train",
+            "extra"
+          ],
+          "epochs": 5,
+          "lr": 0.003,
+          "seed": 145,
+          "data_seed": 145,
+          "head_weight": 1.0
+        },
+        "weights": {
+          "best.pt": "a067f898ad90e27b3c7e9ec6e0d3b26047fdbc342b51346d9ff74d7151ffa62c",
+          "best.pfl": "c8a6ded16f333603b7bb690c33076bf0201c46c8f15a6f3603378996931dbe04"
+        },
+        "parameters": 53217,
+        "bytes": 55344,
+        "workspace": 62848,
+        "epoch": 4,
+        "select": {
+          "n": 800,
+          "fp32": 632,
+          "c": 629
+        },
+        "pets-val": {
+          "n": 369,
+          "fp32": 322,
+          "c": 322
+        },
+        "fp32": 0.8106571815718158,
+        "c": 0.8078446815718158,
+        "n": 99804,
+        "manifest": "af92840f706616d66a737ff892d3d08fcffaff6a54aa35fc8298e5599dd88c59",
+        "steps": 7800,
+        "seconds": 1102.37
+      }
+    ]
+  ],
+  "fp32_diff_95": [
+    -0.015189264340560072,
+    0.0027629290876242042
+  ]
+}

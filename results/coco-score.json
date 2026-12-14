@@ -1,0 +1,11 @@
+{
+  "photos": 1477,
+  "hits": 676,
+  "center": 52,
+  "reference": 550,
+  "gained": 177,
+  "lost": 51,
+  "model": "refine_heads C",
+  "baseline": "scaled C",
+  "subset": "COCO val2017, visible eye pairs"
+}
