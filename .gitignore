@@ -28,6 +28,10 @@ __pycache__/
 !web/examples/shih.png
 !web/examples/tabby.png
 !docs/architecture.png
+!docs/experiments.png
+!docs/predictions.png
+!docs/specifications.png
+!docs/training.png
 
 /focus
 /dist/

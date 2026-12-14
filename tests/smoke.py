@@ -28,6 +28,10 @@ from trials import load  # noqa: E402
 WEIGHTS = ("papillon.pt", "papillon.pfl")
 PUBLIC_RASTERS = {
     "docs/architecture.png",
+    "docs/experiments.png",
+    "docs/predictions.png",
+    "docs/specifications.png",
+    "docs/training.png",
     *(
         f"web/examples/{name}"
         for name in (
